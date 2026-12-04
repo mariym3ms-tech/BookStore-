@@ -87,7 +87,7 @@ export function Cart() {
                     <button
                       type="button"
                       onClick={() => updateQuantity(item.slug, -1)}
-                      disabled={item.quantity <= 1}
+                      disabled={false}
                       className="rounded border px-4 py-2 disabled:opacity-40"
                     >
                       −
@@ -98,7 +98,7 @@ export function Cart() {
                     <button
                       type="button"
                       onClick={() => updateQuantity(item.slug, 1)}
-                      disabled={item.quantity >= item.stock}
+                      disabled={false}
                       className="rounded border px-4 py-2 disabled:opacity-40"
                     >
                       +
