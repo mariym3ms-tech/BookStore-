@@ -21,7 +21,7 @@ credentials: true,
 )
 
 // better-auth needs the raw request body, so this must come before express.json()
-app.all('/api/auth/*splat', toNodeHandler(auth))
+app.use('/api/auth/*', toNodeHandler(auth))
 
 app.use(express.json())
 app.use('/api/products', productsRouter)
