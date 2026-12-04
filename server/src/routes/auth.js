@@ -21,9 +21,9 @@ updateAge: 60 * 60 * 24, // 1 day
 },
 trustedOrigins: [process.env.CLIENT_URL || 'http://localhost:5173'],
 advanced: {
-defaultCookieAttributes: {
-sameSite: 'lax',
-secure: process.env.NODE_ENV === 'production',
-},
+  defaultCookieAttributes: {
+    sameSite: 'none',
+    secure: true,
+  },
 },
 });
