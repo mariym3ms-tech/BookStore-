@@ -3,7 +3,12 @@ import { useSession, signOut } from '../lib/auth-client';
 
 export function Header() {
 // جلب بيانات الجلسة (Session) لمعرفة هل المستخدم مسجل دخول أم لا
-const { data: session } = useSession();
+const { data: session, isPending, error } = useSession();
+
+console.log("Session:", session);
+console.log("Loading:", isPending);
+console.log("Error:", error);
+console.log("Current session:", session);
 
 return (
 <header className="sticky top-0 z-10 border-b border-line bg-bg">
